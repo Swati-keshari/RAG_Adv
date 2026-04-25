@@ -1,0 +1,8 @@
+numpy
+torch
+pypdf
+langchain-text-splitters
+sentence-transformers
+chromadb
+neo4j
+requests
